@@ -1,7 +1,7 @@
 // AI Search Engine - Core module for IPFS-based AI search functionality
 module ssaisearch
 
-go 1.23.8
+go 1.24
 
 require (
 	// GoX utilities for common operations
@@ -11,7 +11,7 @@ require (
 	github.com/gin-gonic/gin v1.10.1
 
 	// IPFS core components for decentralized storage
-	github.com/ipfs/go-cid v0.5.0 // Content ID handling
+	github.com/ipfs/go-cid v0.6.0 // Content ID handling
 	github.com/ipfs/go-unixfsnode v1.10.1 // UnixFS data handling
 	github.com/ipld/go-car/v2 v2.14.3 // Content Addressable Archives
 	github.com/ipld/go-codec-dagpb v1.7.0 // Protocol Buffers codec
@@ -62,7 +62,7 @@ require (
 	github.com/multiformats/go-multibase v0.2.0 // indirect
 	github.com/multiformats/go-multicodec v0.9.0 // indirect
 	github.com/multiformats/go-multihash v0.2.3 // indirect
-	github.com/multiformats/go-varint v0.0.7 // indirect
+	github.com/multiformats/go-varint v0.1.0 // indirect
 	github.com/pelletier/go-toml/v2 v2.2.2 // indirect
 	github.com/petar/GoLLRB v0.0.0-20210522233825-ae3b015fd3e9 // indirect
 	github.com/polydawn/refmt v0.89.0 // indirect
